@@ -27,3 +27,9 @@ def get_data():
 @app.get('/student')
 def Student_data():
     return get_data()
+
+@app.get("/student/{student_id}")
+def student(student_id:str):
+    data=get_data()
+    return data[student_id]
+    
